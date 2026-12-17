@@ -1,0 +1,64 @@
+/* Simple external CSS with a teal-blue theme */
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #0f766e 0%, #0284c7 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #f8fafc;
+  border-top: 5px solid #0f766e;
+  border-radius: 16px;
+  padding: 34px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+
+.auth-title {
+  color: #0f172a;
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+}
+
+.form-control:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 0.2rem rgba(15, 118, 110, 0.2);
+}
+
+.btn-auth {
+  background-color: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 11px;
+  border-radius: 8px;
+  letter-spacing: 0.3px;
+}
+
+.btn-auth:hover {
+  background-color: #0d5f59;
+  border-color: #0d5f59;
+  color: #ffffff;
+}
+
+.auth-link {
+  color: #0f766e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+  color: #0d5f59;
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f" />
+      <stop offset="100%" stop-color="#2b5876" />
+    </linearGradient>
+  </defs>
+  <!-- Sky background -->
+  <rect width="1200" height="420" fill="url(#sky)" />
+  <!-- Ground / Lawn -->
+  <rect y="330" width="1200" height="90" fill="#1b4332" />
+  <!-- Main College Building -->
+  <rect x="240" y="150" width="720" height="180" fill="#8b3a3a" />
+  <!-- Center Tower / Entrance -->
+  <rect x="510" y="95" width="180" height="235" fill="#9e4747" />
+  <polygon points="495,95 600,45 705,95" fill="#6b2d2d" />
+  <!-- Entrance Arch -->
+  <rect x="565" y="245" width="70" height="85" rx="35" fill="#1e293b" />
+  <!-- Building Windows Left -->
+  <rect x="280" y="180" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="350" y="180" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="420" y="180" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="280" y="255" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="350" y="255" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="420" y="255" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <!-- Building Windows Right -->
+  <rect x="735" y="180" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="805" y="180" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="875" y="180" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="735" y="255" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="805" y="255" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <rect x="875" y="255" width="45" height="50" fill="#cbd5e1" opacity="0.7" />
+  <!-- Trees -->
+  <circle cx="140" cy="285" r="55" fill="#2d6a4f" />
+  <circle cx="190" cy="300" r="40" fill="#40916c" />
+  <circle cx="1040" cy="290" r="50" fill="#2d6a4f" />
+  <circle cx="990" cy="305" r="35" fill="#40916c" />
+</svg>
+
