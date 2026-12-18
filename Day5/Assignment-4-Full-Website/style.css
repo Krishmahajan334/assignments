@@ -120,3 +120,15 @@ main {
   font-weight: 700;
 }
 
+.footer-watermark {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.06);
+  text-decoration: none;
+}
+
+.footer-watermark:hover {
+  color: rgba(255, 255, 255, 0.45);
+}
+
