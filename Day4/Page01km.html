@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML CSS practice</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous" />
+    <style>
+        /*interal css*/
+/* selector + declaration block */
+      /* Element Selector */
+        p{
+            color: blueviolet;
+        }
+        div{
+
+            color:aqua
+        }
+/* Id selector */
+        #div1{
+        width: 185px;
+          height: 100px;
+          background-color: rgb(127, 146, 255);
+
+        }
+        /* class selector */
+
+        .mydiv{
+            width: 185px;
+          height: 100px;
+          background-color: rgb(183, 31, 31);
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Header 1</h1>
+    <h2>Header 2</h2>
+     <h3>Header 3</h3>
+    <h4>Header 4</h4>
+    <h5>Header 5</h5>
+<h6>Header 6</h6>
+<p style = "color: blue;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi voluptatem dolores beatae, illum quibusdam inventore est laborum odit, earum, consequatur aliquid. Ullam quaerat dolorum quae hic nam? Deleniti, libero aspernatur.</p>
+
+<h1>List tags</h1>
+<h2>Ordered List</h2>
+<ol>
+    <li>CSE</li>
+    <li>AIML</li>
+    <li>AIDS</li>
+    <li>ENTC</li>
+</ol>
+
+<h2>UnOrdered List</h2>
+<ul>
+    <li>CSE</li>
+    <li>AIML</li>
+    <li>AIDS</li>
+    <li>ENTC</li>
+</ul>
+
+<h1> IMAGE resource tags</h1>
+<img src="courseimages/CPITISS.jpg"></img>
+<img src ="courseimages/CPAC.jpg"></img>
+<img src="courseimages/CPMC.jpg"></img>
+<img src="courseimages/CPBDA.jpg"></img>
+<img src="courseimages/CPESD.jpg"></img>
+
+
+<h1> Form </h1>
+<form>
+    <div id="div1">
+        <label>Name</label>
+        <input type="text" placeholder="firstname" />
+    </div>
+    <div class="mydiv">
+        <label>Email</label>
+        <input type="email" placeholder="someone@example.com" />
+    </div>
+    <div>
+        <label>Password</label>
+        <input type="password" placeholder="" />
+    </div>
+    <div>
+        <label>Mobile</label>
+        <input type="tel" placeholder="+91" />
+    </div>
+    <div>
+        <label>Age</label>
+        <input type="number" placeholder="0" />
+    </div>
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+</form>
+<h3>para gets better spacing</h3>
+<!-- Inline css -->
+<p style="color: red;">This is a para 1</p>
+<p>This is a para 2</p>
+<p>This is a para 3</p>
+<p>This is a para 4</p>
+<h3>div doesn't gets spacing like para</h3>
+
+<div style="color: blue;">This is div1</div>
+<div>This is div2</div>
+<div>This is div3</div>
+
+
+<h1>Products Table</h1>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>pid</th>
+            <th>name</th>
+            <th>price</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>pen</td>
+            <td>20</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>pencil</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>book</td>
+            <td>50</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="2">total</td>
+            <td>80</td>
+        </tr>
+    </tfoot>
+</table>
+
+<script src="demo.js"></script>
+<script src="demo01.js"></script>
+<script src="demo02.js"></script>
+<script src="demo03.js"></script>
+<script src="demo04.js"></script>
+
+
+
+
+</body>
+</html>
