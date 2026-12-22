@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Application</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .counter-card {
+            background-color: #ffffff;
+            padding: 30px 34px;
+            border-radius: 14px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            width: 380px;
+        }
+
+        h2 {
+            margin: 0 0 20px;
+            color: #111827;
+            font-size: 24px;
+        }
+
+        .count-box {
+            background-color: #e9ecef;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 22px;
+        }
+
+        #count {
+            font-size: 56px;
+            font-weight: bold;
+            color: #111827;
+            margin: 0;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        button {
+            padding: 10px 16px;
+            font-size: 15px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: #ffffff;
+            flex: 1;
+        }
+
+        .btn-dec {
+            background-color: #dc2626;
+        }
+
+        .btn-dec:hover {
+            background-color: #b91c1c;
+        }
+
+        .btn-inc {
+            background-color: #15803d;
+        }
+
+        .btn-inc:hover {
+            background-color: #166534;
+        }
+
+        .btn-reset {
+            background-color: #6b7280;
+        }
+
+        .btn-reset:hover {
+            background-color: #4b5563;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="counter-card">
+        <h2>Counter Application</h2>
+
+        <div class="count-box">
+            <p id="count">0</p>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn-dec" onclick="decreaseCount()">− Decrement</button>
+            <button class="btn-inc" onclick="increaseCount()">+ Increment</button>
+            <button class="btn-reset" onclick="resetCount()">↻ Reset</button>
+        </div>
+    </div>
+
+    <script>
+        let count = 0;
+
+        function updateCount() {
+            const countEl = document.getElementById("count");
+            countEl.innerHTML = count;
+
+            if (count > 0) {
+                countEl.style.color = "#15803d";
+            } else if (count < 0) {
+                countEl.style.color = "#dc2626";
+            } else {
+                countEl.style.color = "#111827";
+            }
+        }
+
+        function increaseCount() {
+            count++;
+            updateCount();
+        }
+
+        function decreaseCount() {
+            count--;
+            updateCount();
+        }
+
+        function resetCount() {
+            count = 0;
+            updateCount();
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 16px;
+        }
+
+        .todo-card {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 520px;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            text-align: center;
+            margin: 0 0 20px;
+            color: #111827;
+            font-size: 24px;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            padding: 11px 14px;
+            font-size: 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        input[type="text"]:focus {
+            border-color: #6366f1;
+        }
+
+        .btn-add {
+            background-color: #6366f1;
+            color: #ffffff;
+            border: none;
+            padding: 11px 18px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn-add:hover {
+            background-color: #4f46e5;
+        }
+
+        .stats-row {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .stat-box {
+            flex: 1;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .stat-total {
+            background-color: #e0f2fe;
+            color: #0369a1;
+        }
+
+        .stat-completed {
+            background-color: #dcfce7;
+            color: #15803d;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .task-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 14px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            background-color: #f8fafc;
+        }
+
+        .task-item.completed {
+            background-color: #dcfce7;
+            border-color: #bbf7d0;
+        }
+
+        .task-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex: 1;
+        }
+
+        .task-left input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: #2563eb;
+        }
+
+        .task-text {
+            font-size: 15px;
+            color: #1e293b;
+        }
+
+        .task-item.completed .task-text {
+            text-decoration: line-through;
+            color: #475569;
+        }
+
+        .btn-delete {
+            background-color: #dc2626;
+            color: #ffffff;
+            border: none;
+            padding: 6px 12px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .btn-delete:hover {
+            background-color: #b91c1c;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="todo-card">
+        <h2>To-Do List</h2>
+
+        <div class="input-row">
+            <input type="text" id="taskInput" placeholder="Enter a task..." />
+            <button class="btn-add" onclick="addTask()">+ Add Task</button>
+        </div>
+
+        <div class="stats-row">
+            <div class="stat-box stat-total">Total Tasks: <span id="totalCount">0</span></div>
+            <div class="stat-box stat-completed">Completed: <span id="completedCount">0</span></div>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script>
+        function updateStats() {
+            const allTasks = document.querySelectorAll("#taskList .task-item");
+            const completedTasks = document.querySelectorAll("#taskList .task-item.completed");
+
+            document.getElementById("totalCount").textContent = allTasks.length;
+            document.getElementById("completedCount").textContent = completedTasks.length;
+        }
+
+        function addTask() {
+            const input = document.getElementById("taskInput");
+            const taskText = input.value.trim();
+
+            if (taskText === "") {
+                alert("Please enter a task.");
+                return;
+            }
+
+            const li = document.createElement("li");
+            li.className = "task-item";
+
+            const leftDiv = document.createElement("div");
+            leftDiv.className = "task-left";
+
+            const checkbox = document.createElement("input");
+            checkbox.type = "checkbox";
+            checkbox.onchange = function () {
+                li.classList.toggle("completed", checkbox.checked);
+                updateStats();
+            };
+
+            const span = document.createElement("span");
+            span.className = "task-text";
+            span.textContent = taskText;
+
+            leftDiv.appendChild(checkbox);
+            leftDiv.appendChild(span);
+
+            const deleteBtn = document.createElement("button");
+            deleteBtn.className = "btn-delete";
+            deleteBtn.textContent = "Delete";
+            deleteBtn.onclick = function () {
+                li.remove();
+                updateStats();
+            };
+
+            li.appendChild(leftDiv);
+            li.appendChild(deleteBtn);
+
+            document.getElementById("taskList").appendChild(li);
+            input.value = "";
+            updateStats();
+        }
+    </script>
+</body>
+
+</html>
+
