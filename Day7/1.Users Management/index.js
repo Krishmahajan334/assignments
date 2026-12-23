@@ -107,10 +107,10 @@ async function main() {
         //  const newId = await createUser("Test User", "test@sunbeaminfo.com", "pass@123", "9876543299", "Trainer", "staff")
         // console.log("Inserted User ID:", newId)
 
-        // const updatedRows = await updateUser(8, "Test User Updated", "9876543200", "Senior Trainer")
+        // const updatedRows = await updateUser(newId, "Test User Updated", "9876543200", "Senior Trainer")
         // console.log("Updated Rows:", updatedRows)
 
-        // const statusRows = await updateUserStatus(8, "inactive")
+        // const statusRows = await updateUserStatus(newId, "inactive")
         // console.log("Status Updated Rows:", statusRows)
 
         const deletedRows = await deleteUser(8)
