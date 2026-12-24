@@ -1,0 +1,15 @@
+{
+  "name": "assignment-7-db-connectivity",
+  "version": "1.0.0",
+  "description": "Assignment 7 - MySQL DB Connectivity for Users, Courses, and Modules",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.27.0"
+  }
+}
+

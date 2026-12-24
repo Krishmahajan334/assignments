@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node.js / Environment / OS
+node_modules/
+.env
+.DS_Store
