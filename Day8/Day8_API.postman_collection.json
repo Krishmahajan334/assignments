@@ -1,0 +1,199 @@
+{
+  "info": {
+    "name": "Day 8 - Express & DB Practice",
+    "_postman_id": "d8000000-0000-4000-8000-day800000001",
+    "description": "Postman collection for all Express routes in assignments/Day8 (user.js, Demo03_Expres, Demo04_expres-DB).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:4000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "01. Users (user.js)",
+      "item": [
+        {
+          "name": "Get All Users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/users"
+          }
+        },
+        {
+          "name": "Get User By Email",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/users/email/rohan@sunbeaminfo.com"
+          }
+        },
+        {
+          "name": "Get User By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/users/3"
+          }
+        },
+        {
+          "name": "Create User",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Karan Mehta\",\n  \"email\": \"karan@sunbeaminfo.com\",\n  \"password\": \"Pass@123\",\n  \"phone\": \"9876543299\",\n  \"designation\": \"React Trainer\",\n  \"role\": \"staff\"\n}"
+            },
+            "url": "{{baseUrl}}/users"
+          }
+        },
+        {
+          "name": "Update User",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Rohan Deshmukh\",\n  \"phone\": \"9876500001\",\n  \"designation\": \"Lead Technical Trainer\"\n}"
+            },
+            "url": "{{baseUrl}}/users/3"
+          }
+        },
+        {
+          "name": "Update User Status",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": "{{baseUrl}}/users/3/status/active"
+          }
+        },
+        {
+          "name": "Delete User",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/users/8"
+          }
+        }
+      ]
+    },
+    {
+      "name": "02. Demo03 Express",
+      "item": [
+        {
+          "name": "Home (GET /)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/"
+          }
+        },
+        {
+          "name": "Greet",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/greet"
+          }
+        },
+        {
+          "name": "Get Product",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/product"
+          }
+        },
+        {
+          "name": "Add Product",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 2,\n  \"name\": \"MacBook Air\",\n  \"price\": 95000\n}"
+            },
+            "url": "{{baseUrl}}/product"
+          }
+        }
+      ]
+    },
+    {
+      "name": "03. Demo04 Express-DB (Books)",
+      "item": [
+        {
+          "name": "Get All Books",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/books"
+          }
+        },
+        {
+          "name": "Get Book By ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/books/1"
+          }
+        },
+        {
+          "name": "Add Book",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 10,\n  \"name\": \"The Subtle Art of Not Giving a F\",\n  \"author\": \"Mark Manson\",\n  \"subject\": \"Lessons\",\n  \"price\": 600\n}"
+            },
+            "url": "{{baseUrl}}/books"
+          }
+        },
+        {
+          "name": "Update Book",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"The Subtle Art of Not Giving a F\",\n  \"author\": \"Mark Manson\",\n  \"subject\": \"Self-Help\",\n  \"price\": 450\n}"
+            },
+            "url": "{{baseUrl}}/books/10"
+          }
+        },
+        {
+          "name": "Change Book Price",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": "{{baseUrl}}/books/10/changeprice/520"
+          }
+        },
+        {
+          "name": "Delete Book",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{baseUrl}}/books/10"
+          }
+        }
+      ]
+    }
+  ]
+}
+

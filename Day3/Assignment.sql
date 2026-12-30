@@ -52,11 +52,11 @@ VALUES
     ('Sakshi', 'Kulkarni', 'sakshi@example.com', '9000000010', 'Mumbai', 'ADMIN', 2);
 
 
--- Q3  Display all records from both the users and departments tables.
+-- Q3  Q3 Display all records from both the users and departments tables.
 select * from users;
 SELECT * FROM departments;
 
--- Q4  Display only the first name, last name, email and phone number of all users.
+-- Q4 Q4  Display only the first name, last name, email and phone number of all users.
 
 SELECT first_name, last_name, email ,phone FROM users;
 
